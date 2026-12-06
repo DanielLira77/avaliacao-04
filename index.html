@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Fornalha | Hambúrguer na Brasa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <span class="nav-brand">🔥 La Fornalha</span>
+    <div class="nav-links">
+      <a href="#cardapio">Cardápio</a>
+      <a href="#acompanhamentos">Porções</a>
+      <a href="#pedido">Reservas</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="hero-content">
+      <h1>La Fornalha</h1>
+      <p class="subtitulo">Hambúrguer artesanal feito na brasa de verdade.</p>
+      <p class="info-local">📍 Taguatinga Centro - DF • Terça a Domingo, das 18h às 23h</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="cardapio" aria-labelledby="titulo-burgers">
+      <h2 id="titulo-burgers" class="secao-titulo">Burgers na Brasa</h2>
+      <div class="grid-itens">
+
+        <article class="card">
+          <img src="img/burger1.jpg" alt="Fornalha Clássico">
+          <div class="card-corpo">
+            <div class="card-topo">
+              <h3>Fornalha Clássico</h3>
+              <span class="preco">R$ 28,00</span>
+            </div>
+            <p>Pão brioche selado na manteiga, blend bovino de 160g na brasa, queijo prato e maionese defumada.</p>
+            <a href="#modal-sacola" class="btn-pedir">Selecionar</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/burger2.jpg" alt="Brasa Cheddar & Bacon">
+          <div class="card-corpo">
+            <div class="card-topo">
+              <h3>Brasa Cheddar & Bacon</h3>
+              <span class="preco">R$ 34,00</span>
+            </div>
+            <p>Pão australiano, hambúrguer 180g, creme de cheddar artesanal e tiras de bacon crocante.</p>
+            <a href="#modal-sacola" class="btn-pedir">Selecionar</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/burger3.jpg" alt="Rústico Salada">
+          <div class="card-corpo">
+            <div class="card-topo">
+              <h3>Rústico Salada</h3>
+              <span class="preco">R$ 30,00</span>
+            </div>
+            <p>Pão com gergelim, burger 160g grelhado, queijo muçarela, alface americana, tomate e cebola roxa.</p>
+            <a href="#modal-sacola" class="btn-pedir">Selecionar</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/burger4.jpg" alt="Veggie Defumado">
+          <div class="card-corpo">
+            <div class="card-topo">
+              <h3>Veggie Defumado</h3>
+              <span class="preco">R$ 29,00</span>
+            </div>
+            <p>Pão brioche, hambúrguer artesanal de grão-de-bico e cogumelos, queijo prato e rúcula fresca.</p>
+            <a href="#modal-sacola" class="btn-pedir">Selecionar</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="acompanhamentos" aria-labelledby="titulo-porcoes">
+      <h2 id="titulo-porcoes" class="secao-titulo">Acompanhamentos & Bebidas</h2>
+      <div class="grid-itens">
+
+        <article class="card">
+          <img src="img/batata.jpg" alt="Batata Rústica">
+          <div class="card-corpo">
+            <div class="card-topo">
+              <h3>Batata Rústica com Alecrim</h3>
+              <span class="preco">R$ 18,00</span>
+            </div>
+            <p>Porção individual de batatas cortadas à mão, temperadas com páprica defumada e alecrim.</p>
+            <a href="#modal-sacola" class="btn-pedir">Selecionar</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="img/limonada.jpg" alt="Limonada da Casa">
+          <div class="card-corpo">
+            <div class="card-topo">
+              <h3>Limonada da Casa 400ml</h3>
+              <span class="preco">R$ 10,00</span>
+            </div>
+            <p>Suco natural de limão-taiti batido na hora com gelo e folhas frescas de hortelã.</p>
+            <a href="#modal-sacola" class="btn-pedir">Selecionar</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="pedido" class="secao-contato" aria-labelledby="titulo-contato">
+      <h2 id="titulo-contato">Reserva de Mesa ou Evento</h2>
+      <p>Vai comemorar com a galera? Escolha a quantidade de pessoas e o horário abaixo.</p>
+      
+      <form class="formulario" action="#modal-sacola">
+        <input type="text" placeholder="Seu nome completo" required>
+        <input type="tel" placeholder="Telefone / WhatsApp" required>
+        
+        <div class="campos-duplos">
+          <div class="campo-grupo">
+            <label for="qtd-pessoas">Quantidade de pessoas</label>
+            <select id="qtd-pessoas" required>
+              <option value="" disabled selected>Selecione...</option>
+              <option value="2">2 pessoas</option>
+              <option value="4">4 pessoas</option>
+              <option value="6">6 pessoas</option>
+              <option value="8">8 pessoas</option>
+              <option value="10+">10 ou mais pessoas</option>
+            </select>
+          </div>
+
+          <div class="campo-grupo">
+            <label for="horario-reserva">Horário desejado (18h às 23h)</label>
+            <input type="time" id="horario-reserva" min="18:00" max="23:00" required>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-enviar">Solicitar Reserva</button>
+      </form>
+    </section>
+  </main>
+
+  <a href="#modal-sacola" class="sacola-flutuante">🛍️ Minha Sacola</a>
+
+  <div id="modal-sacola" class="modal">
+    <div class="modal-caixa">
+      <a href="#" class="btn-fechar" aria-label="Fechar">&times;</a>
+      <h3>La Fornalha — Confirmação</h3>
+      <p>Sua solicitação foi registrada com sucesso.</p>
+      <div class="detalhes-pedido">
+        <p><strong>La Fornalha Burger</strong></p>
+        <p>Aguardamos você no horário escolhido!</p>
+      </div>
+      <a href="#" class="btn-confirmar">Fechar</a>
+    </div>
+  </div>
+
+  <footer class="rodape">
+    <p><strong>La Fornalha</strong> • Taguatinga - DF</p>
+    <p>Desenvolvido por Felipe Daniel - Turma J</p>
+  </footer>
+
+</body>
+</html>
